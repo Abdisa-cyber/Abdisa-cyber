@@ -1,1 +1,70 @@
 
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="110" viewBox="0 0 900 110">
+
+  <defs>
+    <linearGradient id="blue">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+
+    <style>
+      .role {
+        font-family: Arial, sans-serif;
+        font-size: 32px;
+        font-weight: bold;
+        fill: url(#blue);
+        opacity: 0;
+      }
+
+      .one { animation: show 25s infinite 0s; }
+      .two { animation: show 25s infinite 5s; }
+      .three { animation: show 25s infinite 10s; }
+      .four { animation: show 25s infinite 15s; }
+      .five { animation: show 25s infinite 20s; }
+
+      @keyframes show {
+        0% { opacity: 0; }
+        2% { opacity: 1; }
+        18% { opacity: 1; }
+        20% { opacity: 0; }
+        100% { opacity: 0; }
+      }
+
+      .cursor {
+        fill: #38bdf8;
+        animation: blink .8s steps(2, start) infinite;
+      }
+
+      @keyframes blink {
+        to { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect width="900" height="110" rx="14" fill="#0b1220"/>
+
+  <text class="role one" x="28" y="65">
+    Software Engineering Student
+  </text>
+
+  <text class="role two" x="28" y="65">
+    Aspiring Full-Stack Developer
+  </text>
+
+  <text class="role three" x="28" y="65">
+    React.js &amp; JavaScript Developer
+  </text>
+
+  <text class="role four" x="28" y="65">
+    PHP &amp; MySQL Developer
+  </text>
+
+  <text class="role five" x="28" y="65">
+    Building Practical Web Applications
+  </text>
+
+  <text class="cursor" x="28" y="65" font-size="32">|</text>
+</svg>
