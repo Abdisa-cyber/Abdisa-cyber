@@ -1,5 +1,9 @@
 
-👋 Hi, I'm Abdisa!
+# 👋 Hi, I'm Abdisa!
+
+<p align="center">
+  <img src="./typing.svg" alt="Animated professional roles" width="100%">
+</p>
 
 💻 Software Engineering Student | Aspiring Full-Stack Developer
 
@@ -13,32 +17,29 @@ I'm a passionate Software Engineering student who enjoys building web applicatio
 
 ---
 
-🛠️ Tech Stack & Skills
+## 🛠️ Tech Stack & Skills
 
-Frontend Development
+**Frontend Development**
+- HTML5
+- CSS3
+- JavaScript
+- React
 
-"HTML5" 
-"CSS3" 
-"JavaScript" 
-"React" 
+**Backend Development**
+- Java
+- PHP
 
-Backend Development
+**Database**
+- MySQL
 
-"Java" 
-"PHP" 
+**Tools**
+- Git
+- GitHub
+- VS Code
 
-Database
-
-"MySQL" 
-
-Tools
-
-"Git" 
-"GitHub" 
-"VS Code" 
 ---
 
-🚀 Featured Projects
+## 🚀 Featured Projects
 
 - 🩸 BloodConnect – Online Blood Bank Management System using PHP and MySQL.
 - 🏥 Pharmacy Management System – A software project focused on pharmacy management.
@@ -48,19 +49,21 @@ Explore my repositories for more projects and development work.
 
 ---
 
-📊 GitHub Statistics
+## 📊 GitHub Statistics
 
-"GitHub Stats" 
-"Top Languages" 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Abdisa-cyber&show_icons=true&theme=tokyonight" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdisa-cyber&layout=compact&theme=tokyonight" height="165">
+</p>
+
 ---
 
-🤝 Connect With Me
+## 🤝 Connect With Me
 
-- GitHub: "@Abdisa-cyber" (https://github.com/Abdisa-cyber)
+- GitHub: [@Abdisa-cyber](https://github.com/Abdisa-cyber)
 
 ---
 
 💡 "Turning ideas into reality through code."
 
 ⭐ Thanks for visiting my profile! Feel free to explore my projects.
-
