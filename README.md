@@ -51,9 +51,6 @@ Explore my repositories for more projects and development work.
 
 ## 📊 GitHub Statistics
 
-
-## 📊 GitHub Statistics
-
 <p align="center">
   <img
     src="https://github-stats-extended.vercel.app/api?username=Abdisa-cyber&show_icons=true&theme=tokyonight"
