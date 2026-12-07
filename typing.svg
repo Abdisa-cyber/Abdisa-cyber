@@ -1,70 +1,60 @@
 
-
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="900" height="110" viewBox="0 0 900 110">
+     width="1000" height="100" viewBox="0 0 1000 100">
 
   <defs>
-    <linearGradient id="blue">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="50%" stop-color="#3b82f6"/>
-      <stop offset="100%" stop-color="#a78bfa"/>
+    <linearGradient id="blue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
     </linearGradient>
 
-    <style>
-      .role {
-        font-family: Arial, sans-serif;
-        font-size: 32px;
-        font-weight: bold;
-        fill: url(#blue);
-        opacity: 0;
-      }
+    <clipPath id="c1"><rect x="0" y="0" width="0" height="80">
+      <animate attributeName="width" dur="42s" repeatCount="indefinite"
+        values="0;0;760;760;0;0" keyTimes="0;0.02;0.043;0.095;0.143;1"/>
+    </rect></clipPath>
 
-      .one { animation: show 25s infinite 0s; }
-      .two { animation: show 25s infinite 5s; }
-      .three { animation: show 25s infinite 10s; }
-      .four { animation: show 25s infinite 15s; }
-      .five { animation: show 25s infinite 20s; }
+    <clipPath id="c2"><rect x="0" y="0" width="0" height="80">
+      <animate attributeName="width" dur="42s" repeatCount="indefinite"
+        values="0;0;650;650;0;0" keyTimes="0;0.163;0.186;0.238;0.286;1"/>
+    </rect></clipPath>
 
-      @keyframes show {
-        0% { opacity: 0; }
-        2% { opacity: 1; }
-        18% { opacity: 1; }
-        20% { opacity: 0; }
-        100% { opacity: 0; }
-      }
+    <clipPath id="c3"><rect x="0" y="0" width="0" height="80">
+      <animate attributeName="width" dur="42s" repeatCount="indefinite"
+        values="0;0;650;650;0;0" keyTimes="0;0.306;0.329;0.381;0.429;1"/>
+    </rect></clipPath>
 
-      .cursor {
-        fill: #38bdf8;
-        animation: blink .8s steps(2, start) infinite;
-      }
+    <clipPath id="c4"><rect x="0" y="0" width="0" height="80">
+      <animate attributeName="width" dur="42s" repeatCount="indefinite"
+        values="0;0;700;700;0;0" keyTimes="0;0.449;0.472;0.524;0.571;1"/>
+    </rect></clipPath>
 
-      @keyframes blink {
-        to { opacity: 0; }
-      }
-    </style>
+    <clipPath id="c5"><rect x="0" y="0" width="0" height="80">
+      <animate attributeName="width" dur="42s" repeatCount="indefinite"
+        values="0;0;780;780;0;0" keyTimes="0;0.592;0.615;0.667;0.714;1"/>
+    </rect></clipPath>
+
+    <clipPath id="c6"><rect x="0" y="0" width="0" height="80">
+      <animate attributeName="width" dur="42s" repeatCount="indefinite"
+        values="0;0;700;700;0;0" keyTimes="0;0.735;0.758;0.81;0.857;1"/>
+    </rect></clipPath>
+
+    <clipPath id="c7"><rect x="0" y="0" width="0" height="80">
+      <animate attributeName="width" dur="42s" repeatCount="indefinite"
+        values="0;0;750;750;0;0" keyTimes="0;0.878;0.901;0.952;1;1"/>
+    </rect></clipPath>
   </defs>
 
-  <rect width="900" height="110" rx="14" fill="#0b1220"/>
+  <g font-family="Segoe UI, Arial, sans-serif"
+     font-size="29" font-weight="700" fill="url(#blue)">
 
-  <text class="role one" x="28" y="65">
-    Software Engineering Student
-  </text>
+    <text x="20" y="60" clip-path="url(#c1)">I'm a 4th-Year Software Engineering Student</text>
+    <text x="20" y="60" clip-path="url(#c2)">I'm an Aspiring Full-Stack Developer</text>
+    <text x="20" y="60" clip-path="url(#c3)">I'm a Web Development Enthusiast</text>
+    <text x="20" y="60" clip-path="url(#c4)">I'm Turning Ideas Into Digital Solutions</text>
+    <text x="20" y="60" clip-path="url(#c5)">I'm Passionate About Building Software Solutions</text>
+    <text x="20" y="60" clip-path="url(#c6)">I'm Continuously Growing as a Developer</text>
+    <text x="20" y="60" clip-path="url(#c7)">I'm a Problem Solver and Lifelong Learner</text>
 
-  <text class="role two" x="28" y="65">
-    Aspiring Full-Stack Developer
-  </text>
-
-  <text class="role three" x="28" y="65">
-    React.js &amp; JavaScript Developer
-  </text>
-
-  <text class="role four" x="28" y="65">
-    PHP &amp; MySQL Developer
-  </text>
-
-  <text class="role five" x="28" y="65">
-    Building Practical Web Applications
-  </text>
-
-  <text class="cursor" x="28" y="65" font-size="32">|</text>
+  </g>
 </svg>
