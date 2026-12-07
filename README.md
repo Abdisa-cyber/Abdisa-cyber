@@ -51,10 +51,22 @@ Explore my repositories for more projects and development work.
 
 ## 📊 GitHub Statistics
 
+
+## 📊 GitHub Statistics
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abdisa-cyber&show_icons=true&theme=tokyonight" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdisa-cyber&layout=compact&theme=tokyonight" height="165">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=Abdisa-cyber&show_icons=true&theme=tokyonight"
+    height="165"
+    alt="GitHub Statistics"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Abdisa-cyber&layout=compact&theme=tokyonight"
+    height="165"
+    alt="Top Languages"
+  />
 </p>
+
 
 ---
 
